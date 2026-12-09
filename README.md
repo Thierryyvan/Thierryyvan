@@ -36,14 +36,16 @@ I enjoy learning by building practical projects, understanding how technologies 
 
 ---
 
-## 🚀 Selected projects
+## 🚀 Selected public projects
 
 | Project | Description | Technologies |
 |---|---|---|
+| [Portfolio](https://github.com/Thierryyvan/Portfolio_update) | Personal portfolio showcasing my background, skills and projects. | Web development |
+| [Trip Planning](https://github.com/Thierryyvan/Trip-Planning) | Application project focused on planning trips. | See repository |
+| [BatailleNavale](https://github.com/Thierryyvan/BatailleNavale) | Battleship game project, developed as a programming project. | Java |
 | [DCISSChatService](https://github.com/Thierryyvan/DCISSChatService) | Java-based instant messaging application developed as part of my studies. | Java · Maven |
-| [BatailleNavale](https://github.com/Thierryyvan/BatailleNavale) | Battleship game project. | Java |
-| [First-Flutter-App](https://github.com/Thierryyvan/First-Flutter-App) | First application built while exploring Flutter. | Flutter · Dart |
-| [The Coding Muse](https://github.com/Thierryyvan/the-coding-muse) | Web development project and experimentation. | React · TypeScript |
+
+*Only public repositories are listed here. Private and client projects are intentionally excluded.*
 
 ---
 
