@@ -20,41 +20,19 @@ I enjoy learning by building practical projects, understanding how technologies 
 
 ---
 
-## 🧰 Technologies & tools
+## 🧰 Languages and tools
 
-**Web development**
-- HTML · CSS · JavaScript
-- React · TypeScript
-
-**Backend & programming**
-- Java · Spring Boot
-- Node.js
-- C# · ASP.NET (learning)
-
-**Data & tools**
-- SQL · PostgreSQL
-- Python · R
-- Excel · VBA
-- Git · GitHub · Maven
-
-**Other**
-- Flutter · Dart
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,java,spring,cs,dotnet,php,laravel,postgres,mysql,python,git,github,linux,flutter&perline=10" alt="Languages and tools" />
+</p>
 
 ---
 
-## 📊 GitHub statistics
+## 📊 My GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Thierryyvan&show_icons=true&include_all_commits=true&hide_border=true" alt="GitHub statistics" />
+  <img src="https://streak-stats.demolab.com?user=Thierryyvan&theme=radical&hide_border=true" alt="GitHub contribution streak statistics" />
 </p>
-
-## 💻 Most used languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thierryyvan&layout=compact&langs_count=8&hide_border=true" alt="Most used programming languages" />
-</p>
-
-<sub>These cards are generated automatically from public GitHub repository data. Private repositories are not included.</sub>
 
 ---
 
